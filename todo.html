@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List | MovieBucks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <h1 class="logo">MovieBucks</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="todo.html" class="active">To-Do</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <header class="hero">
+    <div class="container">
+      <h2>My To-Do List</h2>
+      <p>Stay organized and track your tasks efficiently.</p>
+    </div>
+  </header>
+  <main>
+    <section class="todo-section container">
+      <div class="todo-form">
+        <h3>Add New Task</h3>
+        <form id="todoForm">
+          <div class="form-group">
+            <input type="text" id="taskInput" placeholder="Enter your task..." required>
+            <button type="submit" class="btn">Add Task</button>
+          </div>
+        </form>
+      </div>
+      <div class="todo-list">
+        <h3>Your Tasks</h3>
+        <div id="taskList">
+          <!-- Tasks will be added here dynamically -->
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 MovieBucks. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="todo.js"></script>
+</body>
+</html> 
